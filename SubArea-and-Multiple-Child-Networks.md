@@ -1,6 +1,10 @@
 * Multiple Child Network
 
-A Network object can contain multiple child Network objects.  In the [SubNetworkProcessor.java](https://github.com/InterPSS-Project/ipss-plugin/blob/master/ipss.plugin.multiNet/src/org/ipss/multiNet/algo/SubNetworkProcessor.java) implementation, a Network object is broken into multiple sub network objects. 
+A Network object can contain multiple child Network objects.  
+
+![Net-ChildNet relationship](https://github.com/InterPSS-Project/ExtendedPiecewiseAlgo/blob/master/ExtPiecewiseDocs/docs/Net_ChildNet.PNG)
+
+In the [SubNetworkProcessor.java](https://github.com/InterPSS-Project/ipss-plugin/blob/master/ipss.plugin.multiNet/src/org/ipss/multiNet/algo/SubNetworkProcessor.java) implementation, a Network object is broken into multiple sub network objects. 
 
 * Multiple SubArea
 
